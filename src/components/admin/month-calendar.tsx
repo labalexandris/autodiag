@@ -60,7 +60,7 @@ export function MonthCalendar({
     <div className="space-y-4">
       <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
         <div>
-          <h1 className="text-[26px] font-semibold capitalize leading-tight">{title}</h1>
+          <h1 className="display text-[26px] capitalize leading-tight">{title}</h1>
           <p className="mt-1 text-[14px] text-ink-2">{summary}</p>
         </div>
         <div className="flex items-center gap-2">

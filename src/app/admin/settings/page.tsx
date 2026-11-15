@@ -29,7 +29,7 @@ export default async function SettingsPage() {
   return (
     <div className="space-y-10">
       <header>
-        <h1 className="font-cond text-[32px] font-semibold leading-none sm:text-[38px]">Ρυθμίσεις</h1>
+        <h1 className="display text-[32px] leading-none sm:text-[38px]">Ρυθμίσεις</h1>
         <p className="mt-2.5 text-[15px] text-ink-2">Λογαριασμός, ημερολόγιο, μηνύματα και ό,τι βλέπει ο πελάτης όταν κλείνει ραντεβού.</p>
       </header>
 

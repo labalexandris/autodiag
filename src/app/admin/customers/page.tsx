@@ -25,7 +25,7 @@ export default async function CustomersPage() {
   return (
     <div className="space-y-6">
       <header>
-        <h1 className="font-cond text-[32px] font-semibold leading-none sm:text-[38px]">Πελάτες</h1>
+        <h1 className="display text-[32px] leading-none sm:text-[38px]">Πελάτες</h1>
         <p className="mt-2.5 text-[15px] text-ink-2">
           {customers.length} πελάτες με {vehicles.length} οχήματα. Πάτα σε πελάτη για τα οχήματα και το ιστορικό του.
         </p>

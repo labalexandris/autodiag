@@ -42,7 +42,7 @@ export default async function CustomerPage({ params }: { params: Promise<{ id: s
 
       <header className="flex flex-wrap items-end justify-between gap-5">
         <div>
-          <h1 className="font-cond text-[32px] font-semibold leading-none sm:text-[38px]">{customer.name}</h1>
+          <h1 className="display text-[32px] leading-none sm:text-[38px]">{customer.name}</h1>
           <p className="mt-2.5 text-[15px] text-ink-2">
             Πελάτης από {fmtDate(customer.createdAt)}. {allRecords.length} εργασίες, σύνολο <span className="tnum">{fmtEUR(spent)}</span>
             {noShows > 0 && <span className="text-fuse-red">, {noShows} {noShows === 1 ? "ραντεβού που δεν ήρθε" : "ραντεβού που δεν ήρθε"}</span>}.

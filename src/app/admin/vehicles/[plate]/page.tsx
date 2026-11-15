@@ -57,7 +57,7 @@ export default async function VehiclePage({ params }: { params: Promise<{ plate:
         <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6">
           <Plate plate={vehicle.plate} size="xl" className="self-start" />
           <div>
-            <h1 className="font-cond text-[28px] font-semibold leading-tight sm:text-[32px]">
+            <h1 className="display text-[28px] leading-tight sm:text-[32px]">
               {vehicle.make} {vehicle.model}
             </h1>
             <p className="mt-1 text-[15px] text-ink-2">

@@ -6,15 +6,23 @@
  * πολύμετρου μόνο για «τώρα / χρειάζεται προσοχή».
  */
 :root {
-  --ink: #1e2226;
+  --ink: #1d2126;
   --ink-2: #4b535b;
   /* Δευτερεύον κείμενο: 4,6:1 πάνω στο --bg, για να διαβάζεται και με δυνατό φως στο συνεργείο */
   --ink-3: #646c74;
-  --line: #d8dce0;
-  --line-2: #e6e9ec;
-  --bg: #eceeef;
+  --line: #d9dbd6;
+  --line-2: #e8e9e4;
+  /* Ζεστό «χαρτί» αντί για ψυχρό γκρι: τα λευκά panels ξεχωρίζουν πάνω του */
+  --bg: #f1f0ec;
   --panel: #ffffff;
-  --sunk: #f5f6f7;
+  --sunk: #f6f5f2;
+
+  /* Σκούρο πλαίσιο (sidebar): γραφίτης σαν πίνακας οργάνων */
+  --shell: #15181d;
+  --shell-2: #222830;
+  --shell-line: #2b323b;
+  --shell-ink: #eef0f3;
+  --shell-ink-2: #9aa3ad;
 
   --brand: #1e5fb8;
   --brand-ink: #164a91;
@@ -41,6 +49,11 @@
   --color-bg: var(--bg);
   --color-panel: var(--panel);
   --color-sunk: var(--sunk);
+  --color-shell: var(--shell);
+  --color-shell-2: var(--shell-2);
+  --color-shell-line: var(--shell-line);
+  --color-shell-ink: var(--shell-ink);
+  --color-shell-ink-2: var(--shell-ink-2);
   --color-brand: var(--brand);
   --color-brand-ink: var(--brand-ink);
   --color-brand-soft: var(--brand-soft);
@@ -94,19 +107,23 @@ h1[tabindex="-1"]:focus {
   gap: 0.5rem;
   height: 2.5rem;
   padding: 0 1rem;
-  border-radius: 8px;
+  border-radius: 10px;
   font-weight: 500;
   font-size: 0.9375rem;
-  transition: background-color 120ms, border-color 120ms, color 120ms;
+  transition: background-color 120ms, border-color 120ms, color 120ms, box-shadow 120ms, transform 80ms;
   white-space: nowrap;
+}
+.btn:active:not(:disabled) {
+  transform: translateY(1px);
 }
 .btn:disabled {
   opacity: 0.45;
   cursor: not-allowed;
 }
 .btn-primary {
-  background: var(--brand);
+  background: linear-gradient(180deg, #2a6cc4, var(--brand));
   color: #fff;
+  box-shadow: 0 1px 2px rgba(22, 74, 145, 0.4), 0 6px 16px -8px rgba(30, 95, 184, 0.6);
 }
 .btn-primary:hover:not(:disabled) {
   background: var(--brand-ink);
@@ -165,7 +182,16 @@ textarea.field {
 .panel {
   background: var(--panel);
   border: 1px solid var(--line-2);
-  border-radius: 12px;
+  border-radius: 16px;
+  box-shadow: 0 1px 2px rgba(21, 24, 29, 0.04), 0 12px 32px -24px rgba(21, 24, 29, 0.18);
+}
+
+/* Τίτλοι του admin: Commissioner με «flair», όπως στη σελίδα κράτησης */
+.display {
+  font-family: var(--font-book);
+  font-variation-settings: "FLAR" 100, "VOLM" 40;
+  letter-spacing: -0.02em;
+  font-weight: 650;
 }
 
 @media (prefers-reduced-motion: reduce) {

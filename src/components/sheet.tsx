@@ -62,6 +62,11 @@ export function Sheet({
       onClose={() => {
         if (!ref.current?.open) onClose();
       }}
+      // Escape: κλείνουμε εμείς το παράθυρο (όχι ο browser), ώστε το state να συμφωνεί με το DOM
+      onCancel={(e) => {
+        e.preventDefault();
+        onClose();
+      }}
       onClick={(e) => e.target === ref.current && onClose()}
       aria-labelledby={id}
       className={cn(

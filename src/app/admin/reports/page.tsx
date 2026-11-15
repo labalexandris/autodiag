@@ -86,7 +86,7 @@ export default async function ReportsPage({ searchParams }: { searchParams: Prom
     <div className="space-y-8">
       <header className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <h1 className="font-cond text-[32px] font-semibold leading-none sm:text-[38px]">Αναφορές</h1>
+          <h1 className="display text-[32px] leading-none sm:text-[38px]">Αναφορές</h1>
           <p className="mt-2.5 text-[15px] text-ink-2">Τελευταίες {periods[p]}, σε σύγκριση με το αμέσως προηγούμενο διάστημα.</p>
         </div>
         <nav className="inline-flex rounded-lg border border-line bg-panel p-0.5" aria-label="Διάστημα">
