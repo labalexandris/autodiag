@@ -2,7 +2,7 @@ services:
   - type: web
     name: autodiag
     runtime: node
-    plan: starter
+    plan: free
     region: frankfurt
     buildCommand: npm ci && npm run build
     startCommand: npm run start -- -p $PORT
